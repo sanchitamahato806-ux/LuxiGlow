@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LuxeGlow Salon - Experience premium luxury hair, spa, and bridal treatments tailored to perfection.">
+    <meta property="og:title" content="LuxeGlow Salon | Premium Luxury Beauty Salon">
+    <meta property="og:description" content="Indulge in premium beauty therapies, expert design, and world class cosmetics.">
+    <meta property="og:image" content="images/home/hero.jpg">
+    <title>LuxeGlow Salon | Premium Luxury Experience</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(15,15,15,0.7), rgba(15,15,15,0.7)), url('images/home/hero.jpg') no-repeat center center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 10%;
+        }
+        .hero h2 { font-size: 4rem; color: var(--color-beige); margin-bottom: 1.5rem; }
+        .hero-buttons { display: flex; gap: 1.5rem; }
+        
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .service-home-card {
+            background: var(--bg-secondary);
+            border: 1px solid rgba(255,255,255,0.05);
+            overflow: hidden;
+            transition: var(--transition-smooth);
+        }
+        .service-home-card:hover { transform: translateY(-10px); border-color: var(--color-gold); }
+        .card-img-wrap { height: 250px; overflow: hidden; }
+        .card-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: var(--transition-smooth); }
+        .service-home-card:hover .card-img-wrap img { transform: scale(1.1); }
+        .card-body { padding: 1.5rem; text-align: center; }
+        
+        .stats-bar { background: var(--bg-secondary); display: flex; flex-wrap: wrap; justify-content: space-around; padding: 4rem 5%; text-align: center; border-top: 1px solid var(--glass-border); border-bottom: 1px solid var(--glass-border); }
+        .stat-box h3 { font-size: 3rem; color: var(--color-gold); }
+        
+        .gallery-preview-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+        @media(max-width:768px){ .gallery-preview-grid { grid-template-columns: repeat(2, 1fr); } }
+        .gallery-preview-grid img { height: 200px; width: 100%; object-fit: cover; border: 1px solid transparent; }
+        .gallery-preview-grid img:hover { border-color: var(--color-gold); filter: brightness(1.2); }
+    </style>
+</head>
+<body>
+    <div id="loader"><div class="spinner"></div></div>
+    
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html"><h1>LUXE<span>GLOW</span></h1></a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="booking.html">Book Now</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h2>REDEFINE YOUR ELEGANCE</h2>
+        <p style="color: var(--text-muted); font-size: 1.2rem; max-width: 600px; margin-bottom: 2.5rem;">Step into a sanctuary where luxury style merges seamlessly with elite cosmetic design execution.</p>
+        <div class="hero-buttons">
+            <a href="booking.html" class="btn-gold">Book Appointment</a>
+            <a href="services.html" class="btn-gold">Explore Services</a>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <h2 class="section-title">Signature Offerings</h2>
+        <div class="grid-container">
+            <div class="service-home-card">
+                <div class="card-img-wrap"><img src="images/home/image1.jpg" alt="Artistic Hair Sculptures"></div>
+                <div class="card-body"><h3>Couture Hair Design</h3></div>
+            </div>
+            <div class="service-home-card">
+                <div class="card-img-wrap"><img src="images/home/image7.jpg" alt="Exquisite Facial Therapy"></div>
+                <div class="card-body"><h3>Elite Skin Therapies</h3></div>
+            </div>
+            <div class="service-home-card">
+                <div class="card-img-wrap"><img src="images/home/image4.jpg" alt="Bridal Masterclasses"></div>
+                <div class="card-body"><h3>Bridal Masterpieces</h3></div>
+            </div>
+            <div class="service-home-card">
+                <div class="card-img-wrap"><img src="images/home/image8.jpg" alt="Spa Rituals"></div>
+                <div class="card-body"><h3>Body Spa Rituals</h3></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-bar">
+        <div class="stat-box"><h3 class="counter" data-target="15000">0</h3><p>Happy Clients</p></div>
+        <div class="stat-box"><h3 class="counter" data-target="12">0</h3><p>Years Experience</p></div>
+        <div class="stat-box"><h3 class="counter" data-target="35">0</h3><p>Beauty Experts</p></div>
+        <div class="stat-box"><h3 class="counter" data-target="18">0</h3><p>Industry Awards</p></div>
+    </section>
+
+    <section class="section-padding" style="background-color: var(--bg-secondary);">
+        <h2 class="section-title">Visual Masterpieces</h2>
+        <div class="gallery-preview-grid">
+            <img src="images/services/image1.jpg" alt="Salon Display">
+            <img src="images/services/nail2.jpg" alt="Salon Display">
+            <img src="images/services/bridal3.jpg" alt="Salon Display">
+            <img src="images/services/image2.jpg" alt="Salon Display">
+            <img src="images/services/nail1.jpg" alt="Salon Display">
+            <img src="images/services/bridal2.jpg" alt="Salon Display">
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>LUXEGLOW</h3>
+                <p>Redefining luxury experiences across generations of exceptional style.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">Our History</a></li>
+                    <li><a href="services.html">Services Menu</a></li>
+                    <li><a href="booking.html">Online Booking</a></li>
+                    <li><a href="admin.html">Staff Portal</a></li>
+
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our premium lifestyle updates.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+                    <input type="email" placeholder="Your Luxury Email" required>
+                    <button type="submit">></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 LuxeGlow Salon. Created for Exceptional Standards. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Scroll back to top">↑</button>
+    <a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">W</a>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

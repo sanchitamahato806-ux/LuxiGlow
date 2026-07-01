@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meet our elite aesthetic industry master operators and global stylists.">
+    <title>The Master Artisans | LuxeGlow Salon</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .team-top { padding: 11rem 5% 3rem 5%; text-align: center; }
+        .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2.5rem; padding: 0 5% 5rem 5%; max-width: 1200px; margin: 0 auto; }
+        .team-card { background: var(--bg-secondary); border: 1px solid var(--glass-border); overflow: hidden; text-align: center; transition: var(--transition-smooth); }
+        .team-card:hover { transform: translateY(-5px); border-color: var(--color-gold); }
+        .team-card img { height: 300px; width: 100%; object-fit: cover; }
+        .team-info { padding: 1.5rem; }
+        .team-role { color: var(--color-gold); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.5rem; }
+    </style>
+</head>
+<body>
+    <div id="loader"><div class="spinner"></div></div>
+    
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html"><h1>LUXE<span>GLOW</span></h1></a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="team.html" class="active">Our Team</a></li>
+            <li><a href="booking.html">Book Now</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <section class="team-top">
+        <h1 class="section-title">The Master Artisans</h1>
+        <p style="color: var(--text-muted); max-width: 600px; margin: -1.5rem auto 0 auto;">Meet our world-class, certified beauty consultants and master creative directors.</p>
+    </section>
+
+    <main class="team-grid">
+        <div class="team-card">
+            <img src="images/team/member1.jpg" alt="Ashish Pandey">
+            <div class="team-info">
+                <div class="team-role">Artistic Creative Director</div>
+                <h3>Ashis Pandey</h3>
+                <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.4rem;">14+ Years Active Experience • CIDESCO Certified</p>
+            </div>
+        </div>
+        <div class="team-card">
+            <img src="images/team/member2.jpg" alt="Chaitali Sharma">
+            <div class="team-info">
+                <div class="team-role">Master Hair Sculptor</div>
+                <h3>Chaitali Sharma</h3>
+                <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.4rem;">10+ Years Active Experience • Vidal Sassoon Alumnus</p>
+            </div>
+        </div>
+        <div class="team-card">
+            <img src="images/team/member3.jpg" alt="Arnya Das">
+            <div class="team-info">
+                <div class="team-role">Elite Aesthetician</div>
+                <h3>Aranya Das</h3>
+                <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.4rem;">8+ Years Active Experience • Advanced Clinical Derma Care</p>
+            </div>
+        </div>
+        <div class="team-card">
+            <img src="images/team/member4.jpg" alt="Joydeep Kar">
+            <div class="team-info">
+                <div class="team-role">Bridal HD Specialist</div>
+                <h3>Joydeep Kar</h3>
+                <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.4rem;">12+ Years Active Experience • Hollywood Editorial Lead</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>LUXEGLOW</h3>
+                <p>Redefining luxury experiences across generations of exceptional style.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">Our History</a></li>
+                    <li><a href="services.html">Services Menu</a></li>
+                    <li><a href="booking.html">Online Booking</a></li>
+                    <li><a href="admin.html">Staff Portal</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our premium lifestyle updates.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+                    <input type="email" placeholder="Your Luxury Email" required>
+                    <button type="submit">></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 LuxeGlow Salon. Created for Exceptional Standards. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Scroll back to top">↑</button>
+    <a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">W</a>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

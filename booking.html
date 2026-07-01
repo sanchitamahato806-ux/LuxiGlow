@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Schedule your signature treatment appointment with our real-time portal pipeline.">
+    <title>Book Online | LuxeGlow Salon</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .booking-top { padding: 11rem 5% 2rem 5%; text-align: center; }
+        .booking-split { display: grid; grid-template-columns: 1.21fr 0.79fr; gap: 3.5rem; max-width: 1100px; margin: 0 auto 5rem auto; padding: 0 5%; }
+        @media(max-width: 768px){ .booking-split { grid-template-columns: 1fr; } }
+        .summary-panel { background: var(--bg-secondary); border: 1px solid var(--glass-border); padding: 2rem; border-radius: 4px; height: fit-content; }
+        .popup-modal { position: fixed; top:50%; left:50%; transform: translate(-50%, -50%) scale(0.9); background: var(--bg-secondary); border: 2px solid var(--color-gold); padding: 3rem; z-index: 3000; display: none; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.8); transition: var(--transition-smooth); }
+        .popup-modal.active { display: block; transform: translate(-50%, -50%) scale(1); }
+    </style>
+</head>
+<body>
+    <div id="loader"><div class="spinner"></div></div>
+    
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html"><h1>LUXE<span>GLOW</span></h1></a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="booking.html" class="active">Book Now</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <section class="booking-top">
+        <h1 class="section-title">Secure An Appointment</h1>
+    </section>
+
+    <main class="booking-split">
+        <form id="appointmentForm" class="glass-panel" style="padding: 2.5rem; border-radius: 4px;">
+            <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" class="form-control" required>
+            </div>
+            <div class="form-group">
+                <label for="clientPhone">Secure Phone Line</label>
+                <input type="tel" id="clientPhone" class="form-control" required>
+            </div>
+            <div class="form-group">
+                <label for="clientEmail">Email Address</label>
+                <input type="email" id="clientEmail" class="form-control" required>
+            </div>
+            <div class="form-group">
+                <label for="serviceSelect">Service Suite Selection</label>
+                <select id="serviceSelect" class="form-control" required>
+                    <option value="Hair Styling (₹499)">Hair Styling (₹499)</option>
+                    <option value="Hair Coloring (₹2999)">Hair Coloring (₹2999)</option>
+                    <option value="Bridal HD Makeup (₹4999)">Bridal HD Makeup (₹4999)</option>
+                    <option value="Clinical Facial (1599)">Clinical Facial (1599)</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="staffSelect">Preferred Master Artisan</label>
+                <select id="staffSelect" class="form-control" required>
+                    <option value="Elena Rostova">Elena Rostova (Creative Director)</option>
+                    <option value="Marcus Vance">Marcus Vance (Hair Artistry)</option>
+                    <option value="Aria Montgomery">Aria Montgomery (Skin/Esthetician)</option>
+                </select>
+            </div>
+            <div class="form-group" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                <div>
+                    <label for="bookDate">Appointment Date</label>
+                    <input type="date" id="bookDate" class="form-control" required>
+                </div>
+                <div>
+                    <label for="bookTime">Time Slot</label>
+                    <input type="time" id="bookTime" class="form-control" required>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="notes">Special Requirements / Notes</label>
+                <textarea id="notes" class="form-control" rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn-gold" style="width: 100%;">Confirm Reservation Booking</button>
+        </form>
+
+        <aside class="summary-panel">
+            <h3 style="color: var(--color-gold); border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 0.5rem; margin-bottom: 1rem;">Live Real-Time Statement</h3>
+            <p style="margin-bottom: 0.8rem;">Selected Treatment: <span id="s-service" style="color: var(--color-beige);">Hair Styling ($95)</span></p>
+            <p style="margin-bottom: 0.8rem;">Artisan Assigned: <span id="s-staff" style="color: var(--color-beige);">Elena Rostova</span></p>
+            <p style="margin-bottom: 0.8rem;">Target Date: <span id="s-date" style="color: var(--color-beige);">Not Specified</span></p>
+            <p style="margin-bottom: 1.5rem;">Target Time: <span id="s-time" style="color: var(--color-beige);">Not Specified</span></p>
+            <div style="font-size: 0.8rem; color: var(--text-muted); border-top: 1px solid rgba(255,255,255,0.05); padding-top: 1rem;">
+                *Note: Appointments can be rescheduled online up to 24 hours prior to your session start time.
+            </div>
+        </aside>
+    </main>
+
+    <div class="popup-modal" id="successModal">
+        <h2 style="color: var(--color-gold); margin-bottom: 1rem;">RESERVATION SECURED</h2>
+        <p style="color: var(--text-muted); margin-bottom: 2rem;">Your luxury allocation sequence was recorded successfully. Our concierge desk will contact you shortly.</p>
+        <button class="btn-gold" onclick="document.getElementById('successModal').classList.remove('active')">Acknowledge</button>
+    </div>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>LUXEGLOW</h3>
+                <p>Redefining luxury experiences across generations of exceptional style.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">Our History</a></li>
+                    <li><a href="services.html">Services Menu</a></li>
+                    <li><a href="booking.html">Online Booking</a></li>
+                    <li><a href="admin.html">Staff Portal</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our premium lifestyle updates.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+                    <input type="email" placeholder="Your Luxury Email" required>
+                    <button type="submit">></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 LuxeGlow Salon. Created for Exceptional Standards. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Scroll back to top">↑</button>
+    <a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">W</a>
+
+    <script>
+        const form = document.getElementById("appointmentForm");
+        const inputs = ['serviceSelect', 'staffSelect', 'bookDate', 'bookTime'];
+        
+        inputs.forEach(id => {
+            document.getElementById(id).addEventListener("change", (e) => {
+                const outputId = "s-" + id.replace('Select','').replace('book','').toLowerCase();
+                document.getElementById(outputId).innerText = e.target.value;
+            });
+        });
+
+        form.addEventListener("submit", (e) => {
+            e.preventDefault();
+            
+            const bookingRecord = {
+                id: "LXG-" + Date.now(),
+                name: document.getElementById("fullName").value,
+                phone: document.getElementById("clientPhone").value,
+                email: document.getElementById("clientEmail").value,
+                service: document.getElementById("serviceSelect").value,
+                staff: document.getElementById("staffSelect").value,
+                date: document.getElementById("bookDate").value,
+                time: document.getElementById("bookTime").value,
+                notes: document.getElementById("notes").value,
+                status: "Pending"
+            };
+
+            let localData = JSON.parse(localStorage.getItem("luxe_bookings")) || [];
+            localData.push(bookingRecord);
+            localStorage.setItem("luxe_bookings", JSON.stringify(localData));
+
+            document.getElementById("successModal").classList.add("active");
+            form.reset();
+        });
+    </script>
+    <script src="js/script.js"></script>
+</body>
+</html>

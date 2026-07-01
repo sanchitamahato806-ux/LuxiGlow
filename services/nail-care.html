@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Luxury structural manicures, medical-grade sanitization, and bespoke custom gel art.">
+    <title>Bespoke Nail Care & Art | LuxeGlow Salon</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .subheader { padding: 12rem 5% 4rem 5%; background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('../images/home/hero.jpg') center/cover; text-align: center;}
+        .breadcrumbs { font-size: 0.85rem; color: var(--color-gold); text-transform: uppercase; margin-bottom: 1rem; letter-spacing: 2px; }
+        .details-wrapper { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; max-width: 1200px; margin: 4rem auto; padding: 0 5%; }
+        @media (max-width: 768px) { .details-wrapper { grid-template-columns: 1fr; gap: 2rem; } }
+        .inner-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2rem; }
+        .inner-gallery img { height: 150px; width: 100%; object-fit: cover; border: 1px solid var(--glass-border); }
+    </style>
+</head>
+<body>
+    <div id="loader"><div class="spinner"></div></div>
+
+    <nav class="navbar">
+        <div class="logo"><a href="../index.html"><h1>LUXE<span>GLOW</span></h1></a></div>
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../about.html">About</a></li>
+            <li><a href="../services.html" class="active">Services</a></li>
+            <li><a href="../pricing.html">Pricing</a></li>
+            <li><a href="../gallery.html">Gallery</a></li>
+            <li><a href="../team.html">Our Team</a></li>
+            <li><a href="../booking.html">Book Now</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="subheader">
+        <div class="breadcrumbs"><a href="../index.html">Home</a> / <a href="../services.html">Services</a> / Nail Care</div>
+        <h1 style="font-size: 3.5rem; color: var(--color-beige);">BESPOKE NAIL CARE & ART</h1>
+    </header>
+
+    <main class="details-wrapper">
+        <div>
+            <h2 style="color: var(--color-gold); margin-bottom: 1rem;">Nail Health Architecture & Design</h2>
+            <p style="color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.8;">We view nail styling as architectural design on a miniature scale. Moving past quick chemical color changes, we focus on cuticle conditioning, structural enhancements, and hand-painted art using low-toxicity, breathable luxury gel formulas.</p>
+            <ul style="list-style-position: inside; color: var(--text-light); margin-bottom: 2rem; line-height: 2;">
+                <li>Autoclave-grade complete tool sterilization</li>
+                <li>Non-damaging builder-gel reinforcement layers</li>
+                <li>Hand-painted fine art details</li>
+            </ul>
+            <a href="../booking.html" class="btn-gold">Book Nail Session</a>
+        </div>
+        <div>
+            <h2 style="color: var(--color-gold); margin-bottom: 1rem;">The Protocol</h2>
+            <p style="color: var(--text-muted); margin-bottom: 0.5rem;"><strong>01. Reshaping:</strong> Precision edge work tailored to your hand anatomy.</p>
+            <p style="color: var(--text-muted); margin-bottom: 0.5rem;"><strong>02. Hydration Wrap:</strong> Hot towel application with single-origin argan oil blends.</p>
+            <p style="color: var(--text-muted); margin-bottom: 2rem;"><strong>03. Overlay:</strong> Multi-layer cured resin coating for a glossy, durable finish.</p>
+            
+            <h3>Design Gallery</h3>
+            <div class="inner-gallery">
+                <img src="../images/services/nail1.jpg" alt="Minimalist Geometric Line Design">
+                <img src="../images/services/nail2.jpg" alt="Rich Pearl Shimmer Finishes">
+                <img src="../images/services/nail3.jpg" alt="Flawless French Tip Work">
+            </div>
+        </div>
+    </main>
+
+    <section class="section-padding" style="background: var(--bg-secondary);">
+        <h2 class="section-title">Nail Intelligence</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-trigger">What is your tool sanitization standard? <span>+</span></button>
+                <div class="faq-content"><p>We prioritize your health. All metal tools go through a complete dental-grade chemical wash and high-temperature autoclave heat sterilization inside sealed indicator pouches opened directly in front of you.</p></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-trigger">How long do builder gel extensions last? <span>+</span></button>
+                <div class="faq-content"><p>Our premium builder-gel architectures are designed to hold their shape and glossy finish for 3 to 4 weeks before needing a rebalancing touch-up.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="background: var(--bg-primary); border-top: 1px solid var(--glass-border); padding: 4rem 5%;">
+        <div style="text-align: center; color: var(--text-muted); font-size: 0.85rem;">
+            <p>&copy; 2026 LuxeGlow Salon. High Specialty Document System Node. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore LuxeGlow comprehensive collection of hair, skin, and spa specialty options.">
+    <title>Services Menu | LuxeGlow Salon</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .services-top { padding: 11rem 5% 4rem 5%; text-align: center; }
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2.5rem; padding: 0 5% 5rem 5%; }
+        .service-card { background: var(--bg-secondary); border: 1px solid var(--glass-border); border-radius: 4px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; }
+        .service-card img { height: 260px; width: 100%; object-fit: cover; }
+        .service-info { padding: 1.8rem; }
+        .service-meta { display: flex; justify-content: space-between; color: var(--color-gold); font-size: 0.9rem; margin-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 0.5rem; }
+        .service-actions { display: flex; gap: 1rem; padding: 0 1.8rem 1.8rem 1.8rem; }
+        .service-actions .btn-gold { flex: 1; text-align: center; font-size: 0.75rem; padding: 0.6rem 0; }
+    </style>
+</head>
+<body>
+    <div id="loader"><div class="spinner"></div></div>
+    
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html"><h1>LUXE<span>GLOW</span></h1></a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html" class="active">Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="booking.html">Book Now</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <section class="services-top">
+        <h1 class="section-title">Curated Service Suites</h1>
+        <p style="color: var(--text-muted); max-width: 650px; margin: -1.5rem auto 3rem auto; text-align: center;">Select a signature specialty system to review pricing structures, procedural workflows, and dedicated packages.</p>
+    </section>
+
+    <section class="services-grid">
+        <div class="service-card">
+            <img src="images/image1.jpg" alt="Hair Styling">
+            <div class="service-info">
+                <div class="service-meta"><span>60Mins</span><span>From ₹1999</span></div>
+                <h3 style="font-size: 1.6rem; margin-bottom: 0.5rem;">Hair Styling</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">Couture transformations, custom cuts, and high-fashion runway blowouts.</p>
+            </div>
+            <div class="service-actions">
+                <a href="booking.html" class="btn-gold">Book Now</a>
+                <a href="services/hair-styling.html" class="btn-gold">Learn More</a>
+            </div>
+        </div>
+        <div class="service-card">
+            <img src="images/image2.jpg" alt="Hair Coloring">
+            <div class="service-info">
+                <div class="service-meta"><span>120Mins</span><span>From ₹3999</span></div>
+                <h3 style="font-size: 1.6rem; margin-bottom: 0.5rem;">Hair Coloring</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">Balayage, precision highlights, and rich, multi-dimensional tones.</p>
+            </div>
+            <div class="service-actions">
+                <a href="booking.html" class="btn-gold">Book Now</a>
+                <a href="services/hair-coloring.html" class="btn-gold">Learn More</a>
+            </div>
+        </div>
+        <div class="service-card">
+            <img src="images/image3.jpg" alt="Hair Spa">
+            <div class="service-info">
+                <div class="service-meta"><span>45Mins</span><span>From ₹899</span></div>
+                <h3 style="font-size: 1.6rem; margin-bottom: 0.5rem;">Hair Spa</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">Deep conditioning, scalp therapy, and intense moisture restoration.</p>
+            </div>
+            <div class="service-actions">
+                <a href="booking.html" class="btn-gold">Book Now</a>
+                <a href="services/hair-spa.html" class="btn-gold">Learn More</a>
+            </div>
+        </div>
+        <div class="service-card">
+            <img src="images/image4.jpg" alt="Bridal Makeup">
+            <div class="service-info">
+                <div class="service-meta"><span>150Mins</span><span>From ₹4999</span></div>
+                <h3 style="font-size: 1.6rem; margin-bottom: 0.5rem;">Bridal Makeup</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">Flawless HD makeup, personalized consultation, and full day trials.</p>
+            </div>
+            <div class="service-actions">
+                <a href="booking.html" class="btn-gold">Book Now</a>
+                <a href="services/bridal-makeup.html" class="btn-gold">Learn More</a>
+            </div>
+        </div>
+        <div class="service-card">
+            <img src="images/image5.jpg" alt="Facial Treatment">
+            <div class="service-info">
+                <div class="service-meta"><span>75Mins</span><span>From ₹1999</span></div>
+                <h3 style="font-size: 1.6rem; margin-bottom: 0.5rem;">Facial Treatment</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">Advanced clinical hydration, skin tightening, and organic extractions.</p>
+            </div>
+            <div class="service-actions">
+                <a href="booking.html" class="btn-gold">Book Now</a>
+                <a href="services/facial-treatment.html" class="btn-gold">Learn More</a>
+            </div>
+        </div>
+        <div class="service-card">
+            <img src="images/image6.jpg" alt="Nail Care">
+            <div class="service-info">
+                <div class="service-meta"><span>60Mins</span><span>From ₹499</span></div>
+                <h3 style="font-size: 1.6rem; margin-bottom: 0.5rem;">Nail Care</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">Luxury manicures, custom gel architecture, and extensions.</p>
+            </div>
+            <div class="service-actions">
+                <a href="booking.html" class="btn-gold">Book Now</a>
+                <a href="services/nail-care.html" class="btn-gold">Learn More</a>
+            </div>
+        </div>
+        <div class="service-card">
+            <img src="images/image7.jpg" alt="Skin Care">
+            <div class="service-info">
+                <div class="service-meta"><span>90Mins</span><span>From ₹4599</span></div>
+                <h3 style="font-size: 1.6rem; margin-bottom: 0.5rem;">Skin Care</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">Chemical peels, microdermabrasion, and tailored skin nutrition.</p>
+            </div>
+            <div class="service-actions">
+                <a href="booking.html" class="btn-gold">Book Now</a>
+                <a href="services/skin-care.html" class="btn-gold">Learn More</a>
+            </div>
+        </div>
+        <div class="service-card">
+            <img src="images/image8.jpg" alt="Spa Therapy">
+            <div class="service-info">
+                <div class="service-meta"><span>90Mins</span><span>₹2999</span></div>
+                <h3 style="font-size: 1.6rem; margin-bottom: 0.5rem;">Spa Therapy</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">Hot stone massage, detox body wraps, and aromatherapy sessions.</p>
+            </div>
+            <div class="service-actions">
+                <a href="booking.html" class="btn-gold">Book Now</a>
+                <a href="services/spa-therapy.html" class="btn-gold">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>LUXEGLOW</h3>
+                <p>Redefining luxury experiences across generations of exceptional style.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">Our History</a></li>
+                    <li><a href="services.html">Services Menu</a></li>
+                    <li><a href="booking.html">Online Booking</a></li>
+                    <li><a href="admin.html">Staff Portal</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our premium lifestyle updates.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+                    <input type="email" placeholder="Your Luxury Email" required>
+                    <button type="submit">></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 LuxeGlow Salon. Created for Exceptional Standards. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Scroll back to top">↑</button>
+    <a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">W</a>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

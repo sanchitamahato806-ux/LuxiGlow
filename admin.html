@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeGlow Hub - Security Administration</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body style="background-color: #050505;">
+
+    <div id="authBarrier">
+        <form id="loginForm" class="glass-panel">
+            <h2 style="color: var(--color-gold); text-align: center; margin-bottom: 1.5rem;">LUXEGLOW SECURE LINK</h2>
+            <div class="form-group">
+                <label>Admin Username</label>
+                <input type="text" id="adminUser" class="form-control" required>
+            </div>
+            <div class="form-group">
+                <label>System Password</label>
+                <input type="password" id="adminPass" class="form-control" required>
+            </div>
+            <button type="submit" class="btn-gold" style="width:100%;">Authorize System Boot</button>
+        </form>
+    </div>
+
+    <div id="dashboardApp">
+        <aside class="sidebar">
+            <h2 style="color: var(--color-gold); padding-bottom: 1rem; border-bottom:1px solid rgba(255,255,255,0.1)">LuxeGlow Panel</h2>
+            <ul style="list-style:none; margin-top: 2rem;">
+                <li style="padding: 0.8rem 0; color: var(--color-gold); cursor:pointer;">➔ Reservation Records</li>
+                <li style="padding: 0.8rem 0; opacity:0.5; cursor:not-allowed;">Configuration Profiles</li>
+                <li style="padding: 0.8rem 0; opacity:0.5; cursor:not-allowed;">Metrics Reports</li>
+                <li style="padding: 2rem 0 0 0; color: #ff4444; cursor:pointer;" onclick="location.reload();">System Logout</li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <header style="display: flex; justify-content:space-between; align-items:center; margin-bottom: 3rem;">
+                <h1>Reservation Overview Matrix</h1>
+                <div>Active Security Token: <span style="color: #25d366;">VALID</span></div>
+            </header>
+
+            <section class="metrics-grid">
+                <div class="metric-card"><h3>Total Allocations</h3><p id="m-total" style="font-size: 2rem; color: var(--color-gold);">0</p></div>
+                <div class="metric-card"><h3>Pending Verification</h3><p id="m-pending" style="font-size: 2rem; color: #ffbb33;">0</p></div>
+                <div class="metric-card"><h3>Confirmed Slots</h3><p id="m-confirmed" style="font-size: 2rem; color: #00C851;">0</p></div>
+            </section>
+
+            <div class="filter-actions-bar">
+                <input type="text" id="searchBar" class="form-control" placeholder="Filter records by client name..." style="max-width: 400px; margin-bottom: 1.5rem;">
+            </div>
+
+            <div style="overflow-x: auto; background: var(--bg-secondary); border: 1px solid var(--glass-border);">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>ID Code</th>
+                            <th>Client Name</th>
+                            <th>Target Treatment</th>
+                            <th>Artisan</th>
+                            <th>Date / Time</th>
+                            <th>Status Line</th>
+                            <th>Available Operations</th>
+                        </tr>
+                    </thead>
+                    <tbody id="adminTableBody"></tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>

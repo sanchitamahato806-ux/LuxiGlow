@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Review transparent pricing tiers and luxury service packages.">
+    <title>Pricing Matrix | LuxeGlow Salon</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .pricing-top { padding: 11rem 5% 3rem 5%; text-align: center; }
+        .tier-wrapper { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; padding: 2rem 5%; max-width: 1200px; margin: 0 auto; }
+        .tier-card { background: var(--bg-secondary); border: 1px solid var(--glass-border); padding: 3rem 2rem; text-align: center; transition: var(--transition-smooth); position: relative; }
+        .tier-card.featured { border-color: var(--color-gold); background: rgba(214, 175, 55, 0.03); }
+        .tier-price { font-size: 3rem; font-family: var(--font-luxury); color: var(--color-gold); margin: 1.5rem 0; }
+        .tier-features { list-style: none; color: var(--text-muted); margin-bottom: 2.5rem; line-height: 2.2; }
+        
+        .comp-table { width: 100%; border-collapse: collapse; margin-top: 4rem; text-align: left; }
+        .comp-table th, .comp-table td { padding: 1rem; border-bottom: 1px solid rgba(255,255,255,0.05); }
+        .comp-table th { color: var(--color-gold); font-family: var(--font-luxury); font-size: 1.3rem; }
+    </style>
+</head>
+<body>
+    <div id="loader"><div class="spinner"></div></div>
+    
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html"><h1>LUXE<span>GLOW</span></h1></a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="pricing.html" class="active">Pricing</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="booking.html">Book Now</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <section class="pricing-top">
+        <h1 class="section-title">Transparent Luxury Pricing</h1>
+    </section>
+
+    <div class="tier-wrapper">
+        <div class="tier-card">
+            <h3>Essential Suite</h3>
+            <div class="tier-price">₹799<span style="font-size: 1rem; color: var(--text-muted);">/session</span></div>
+            <ul class="tier-features">
+                <li>Standard Haircut & Style</li>
+                <li>Basic Scalp Conditioning</li>
+                <li>Artistic Blowout Option</li>
+                <li style="text-decoration: line-through; opacity: 0.4;">Elite Skin Exfoliation</li>
+            </ul>
+            <a href="booking.html" class="btn-gold">Select Package</a>
+        </div>
+        <div class="tier-card featured">
+            <h3 style="color: var(--color-gold);">Luxe Signature</h3>
+            <div class="tier-price">₹2999<span style="font-size: 1rem; color: var(--text-muted);">/session</span></div>
+            <ul class="tier-features">
+                <li>Couture Haircut & Multi-Tone Tint</li>
+                <li>Advanced Structural Hair Spa treatment</li>
+                <li>Complementary Premium Hydration Facial</li>
+                <li>Express Microdermabrasion Access</li>
+            </ul>
+            <a href="booking.html" class="btn-gold" style="background: var(--color-gold); color: #000;">Select Package</a>
+        </div>
+        <div class="tier-card">
+            <h3>Imperial Ritual</h3>
+            <div class="tier-price">₹4999<span style="font-size: 1rem; color: var(--text-muted);">/session</span></div>
+            <ul class="tier-features">
+                <li>Unlimited Master Stylist Direction</li>
+                <li>Full Thermal Deep-Conditioning Spa Wrap</li>
+                <li>Gold-Leaf Derma Radiant Infusion Facial</li>
+                <li>Luxury Complimentary Champagne Bar Access</li>
+            </ul>
+            <a href="booking.html" class="btn-gold">Select Package</a>
+        </div>
+    </div>
+
+    <section class="section-padding" style="max-width: 1000px; margin: 0 auto;">
+        <h2 class="section-title">Feature Comparison Matrix</h2>
+        <div style="overflow-x: auto;">
+            <table class="comp-table">
+                <thead>
+                    <tr>
+                        <th>Privilege Option</th>
+                        <th>Essential</th>
+                        <th>Signature</th>
+                        <th>Imperial</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Premium Product Lines</td><td>✓</td><td>✓</td><td>✓</td></tr>
+                    <tr><td>Complimentary Refreshments</td><td>—</td><td>✓</td><td>✓</td></tr>
+                    <tr><td>Priority Rebooking Allocation</td><td>—</td><td>—</td><td>✓</td></tr>
+                    <tr><td>Private Suite Booking Space</td><td>—</td><td>—</td><td>✓</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>LUXEGLOW</h3>
+                <p>Redefining luxury experiences across generations of exceptional style.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">Our History</a></li>
+                    <li><a href="services.html">Services Menu</a></li>
+                    <li><a href="booking.html">Online Booking</a></li>
+                    <li><a href="admin.html">Staff Portal</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our premium lifestyle updates.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+                    <input type="email" placeholder="Your Luxury Email" required>
+                    <button type="submit">></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 LuxeGlow Salon. Created for Exceptional Standards. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Scroll back to top">↑</button>
+    <a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">W</a>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

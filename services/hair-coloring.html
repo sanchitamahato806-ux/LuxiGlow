@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Multi-dimensional hand-painted balayage, high-fidelity tones, and smart color protection.">
+    <title>Artisanal Hair Coloring | LuxeGlow Salon</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .subheader { padding: 12rem 5% 4rem 5%; background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('../images/home/hero.jpg') center/cover; text-align: center;}
+        .breadcrumbs { font-size: 0.85rem; color: var(--color-gold); text-transform: uppercase; margin-bottom: 1rem; letter-spacing: 2px; }
+        .details-wrapper { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; max-width: 1200px; margin: 4rem auto; padding: 0 5%; }
+        @media (max-width: 768px) { .details-wrapper { grid-template-columns: 1fr; gap: 2rem; } }
+        .inner-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2rem; }
+        .inner-gallery img { height: 150px; width: 100%; object-fit: cover; border: 1px solid var(--glass-border); }
+    </style>
+</head>
+<body>
+    <div id="loader"><div class="spinner"></div></div>
+
+    <nav class="navbar">
+        <div class="logo"><a href="../index.html"><h1>LUXE<span>GLOW</span></h1></a></div>
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../about.html">About</a></li>
+            <li><a href="../services.html" class="active">Services</a></li>
+            <li><a href="../pricing.html">Pricing</a></li>
+            <li><a href="../gallery.html">Gallery</a></li>
+            <li><a href="../team.html">Our Team</a></li>
+            <li><a href="../booking.html">Book Now</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="subheader">
+        <div class="breadcrumbs"><a href="../index.html">Home</a> / <a href="../services.html">Services</a> / Hair Coloring</div>
+        <h1 style="font-size: 3.5rem; color: var(--color-beige);">ARTISANAL HAIR COLORING</h1>
+    </header>
+
+    <main class="details-wrapper">
+        <div>
+            <h2 style="color: var(--color-gold); margin-bottom: 1rem;">High-Fidelity Chromatic Design</h2>
+            <p style="color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.8;">We treat coloring as fine art photography composition. Using premium French and Italian conditioning lighteners, we create seamless, multi-dimensional tones that catch and reflect natural light beautifully while preserving the structural integrity of your hair fibers.</p>
+            <ul style="list-style-position: inside; color: var(--text-light); margin-bottom: 2rem; line-height: 2;">
+                <li>Hand-swept custom balayage mapping</li>
+                <li>Plex-infused structural shield technologies</li>
+                <li>High-gloss glaze formulation and locking</li>
+            </ul>
+            <a href="../booking.html" class="btn-gold">Book Color Architecture</a>
+        </div>
+        <div>
+            <h2 style="color: var(--color-gold); margin-bottom: 1rem;">The Protocol</h2>
+            <p style="color: var(--text-muted); margin-bottom: 0.5rem;"><strong>01. Chroma Matching:</strong> Melanin level parsing and skin undertone alignment.</p>
+            <p style="color: var(--text-muted); margin-bottom: 0.5rem;"><strong>02. Application:</strong> Zoned hand-painting or micro-foiling with customized developers.</p>
+            <p style="color: var(--text-muted); margin-bottom: 2rem;"><strong>03. Glaze & Seal:</strong> Acidic pH leveling gloss to close cuticles and deeply lock in pigment radiance.</p>
+            
+            <h3>Color Portfolio</h3>
+            <div class="inner-gallery">
+                <img src="../images/services/image1.jpg" alt="Dimensional Melt Balayage">
+                <img src="../images/services/image2.jpg" alt="Cool Platinum Reflection">
+                <img src="../images/services/image3.jpg" alt="Rich Amber Tones">
+            </div>
+        </div>
+    </main>
+
+    <section class="section-padding" style="background: var(--bg-secondary);">
+        <h2 class="section-title">Color Care Guide</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-trigger">What precautions preserve color vibrancy? <span>+</span></button>
+                <div class="faq-content"><p>Avoid washing with hot water for the first 72 hours. We highly recommend using sulfate-free, UV-blocking professional luxury lines exclusively.</p></div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-trigger">Do you use bond protectors during lightening? <span>+</span></button>
+                <div class="faq-content"><p>Yes, absolutely. Every premium transformation uses advanced bond-building technology mixed directly into the formulation to prevent structural damage.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="background: var(--bg-primary); border-top: 1px solid var(--glass-border); padding: 4rem 5%;">
+        <div style="text-align: center; color: var(--text-muted); font-size: 0.85rem;">
+            <p>&copy; 2026 LuxeGlow Salon. High Specialty Document System Node. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

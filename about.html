@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about LuxeGlow Salon heritage, values, and visual journey timeline.">
+    <title>Our Story | LuxeGlow Salon</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .about-header { padding: 12rem 5% 6rem 5%; text-align: center; background: linear-gradient(rgba(15,15,15,0.85), rgba(15,15,15,0.85)), url('images/home/hero.jpg') center/cover; }
+        .timeline-container { position: relative; max-width: 900px; margin: 4rem auto; padding: 2rem 0; }
+        .timeline-container::after { content: ''; position: absolute; width: 2px; background: var(--color-gold); top: 0; bottom: 0; left: 50%; margin-left: -1px; }
+        .timeline-block { padding: 10px 40px; position: relative; background: inherit; width: 50%; box-sizing: border-box; }
+        .timeline-block.left { left: 0; text-align: right; }
+        .timeline-block.right { left: 50%; text-align: left; }
+        .timeline-block::after { content: ' '; position: absolute; width: 12px; height: 12px; right: -7px; background-color: var(--bg-primary); border: 2px solid var(--color-gold); top: 15px; border-radius: 50%; z-index: 1; }
+        .timeline-block.right::after { left: -5px; }
+        .block-content { padding: 1.5rem; background: var(--bg-secondary); border: 1px solid var(--glass-border); border-radius: 4px; }
+        @media screen and (max-width: 600px) {
+            .timeline-container::after { left: 31px; }
+            .timeline-block { width: 100%; padding-left: 70px; padding-right: 25px; }
+            .timeline-block.left, .timeline-block.right { left: 0; text-align: left; }
+            .timeline-block.left::after, .timeline-block.right::after { left: 25px; }
+        }
+    </style>
+</head>
+<body>
+    <div id="loader"><div class="spinner"></div></div>
+    
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html"><h1>LUXE<span>GLOW</span></h1></a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="booking.html">Book Now</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <section class="about-header">
+        <h1 style="font-size: 3.5rem; color: var(--color-gold);">THE LUXEGLOW LEGACY</h1>
+        <p style="color: var(--color-beige); letter-spacing: 2px; text-transform: uppercase; font-size: 0.9rem;">Crafting Exquisite Beauty Ecosystems Since 2014</p>
+    </section>
+
+    <section class="section-padding">
+        <div style="max-width: 900px; margin: 0 auto; text-align: center;">
+            <h2 style="font-family: var(--font-luxury); font-size: 2.2rem; margin-bottom: 1.5rem;">Our Philosophy</h2>
+            <p style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 3rem;">We believe beauty is an architectural personal statement. Our goal is to craft spaces and provide customized clinical and artistic treatments that enhance individual elegance with zero compromise.</p>
+        </div>
+
+        <div class="timeline-container">
+            <div class="timeline-block left">
+                <div class="block-content">
+                    <h3 style="color: var(--color-gold);">2014</h3>
+                    <h4>The Inception</h4>
+                    <p style="color: var(--text-muted);">Opened our first elite single-chair studio lounge in downtown.</p>
+                </div>
+            </div>
+            <div class="timeline-block right">
+                <div class="block-content">
+                    <h3 style="color: var(--color-gold);">2018</h3>
+                    <h4>National Recognition</h4>
+                    <p style="color: var(--text-muted);">Awarded Best Luxury Spa Architecture Experience boutique title.</p>
+                </div>
+            </div>
+            <div class="timeline-block left">
+                <div class="block-content">
+                    <h3 style="color: var(--color-gold);">2026</h3>
+                    <h4>Digital Expansion & Innovation</h4>
+                    <p style="color: var(--text-muted);">Launched direct premium booking integration channels across global spaces.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>LUXEGLOW</h3>
+                <p>Redefining luxury experiences across generations of exceptional style.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">Our History</a></li>
+                    <li><a href="services.html">Services Menu</a></li>
+                    <li><a href="booking.html">Online Booking</a></li>
+                    <li><a href="admin.html">Staff Portal</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our premium lifestyle updates.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+                    <input type="email" placeholder="Your Luxury Email" required>
+                    <button type="submit">></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 LuxeGlow Salon. Created for Exceptional Standards. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Scroll back to top">↑</button>
+    <a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">W</a>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
